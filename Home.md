@@ -5,4 +5,4 @@
 * API
 
 ## Common issues
-* Login
+* [Login](/login)
