@@ -1,6 +1,10 @@
 > [!WARNING]
 > The API authentication will soon be revamped.
 
+> [!WARNING]
+> The API will soon be refactored, this will mostly change response statuses
+
+
 This is a short guide on how to use the frii.site API. You can manage domains and account settings through the API.
 
 ## Domains
