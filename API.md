@@ -58,7 +58,7 @@ Body JSON: `{"domain":string, "content":string, "type":string}`
 
 cURL:
 ```
-curl -X PATCH -H "Content-Type: application/json" -H "X-Api-Key: $APIV1=xxxxx" --data "{\"domain\":\"awesome-domain\",\"content\":\"1.2.3.4\",\"type\":\"A\"}" localhost:5000/modify-domain
+curl -X PATCH -H "Content-Type: application/json" -H "X-Api-Key: $APIV1=xxxxx" --data "{\"domain\":\"awesome-domain\",\"content\":\"1.2.3.4\",\"type\":\"A\"}" https://api.frii.site/modify-domain
 ```
 
 | Status | Response |
