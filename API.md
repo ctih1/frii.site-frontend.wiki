@@ -11,6 +11,11 @@ Are you ready to use frii.site for your specifics needs?
 {"domains":Array<string>, "perms":Array<string>,"comment":string}
 ```
 
+and the following headers: 
+```
+{"Content-Type":"application/json","X-Auth-Token":token (found in localstorage)}
+```
+
 <details>
 <summary>More info</summary>
  
