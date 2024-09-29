@@ -99,7 +99,7 @@ make sure you include your frii.site username with in the pull request
 | How many people speak it | Reward |
 | ------------------------ | ------ |
 | less than 5 million      | Added to the contributors |
-| 5 million - 50 million   | 1 extra domain |
-| 51 million - 99 million  | 2 extra domains |
-| 100 million - 500 million| 3 extra domains |
-| more than 500 million    | 4 extra domains |
+| 5 million - 50 million   | 150 credits |
+| 51 million - 99 million  | 350 credits |
+| 100 million - 500 million| 500 credits |
+| more than 500 million    | 800 credits |
