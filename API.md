@@ -6,6 +6,21 @@ Are you ready to use frii.site for your specifics needs?
 
 
 ## Getting started
+### Methods
+There are two methods to create an API key.
+
+<details>
+<summary> 1. Using the website</summary>
+
+1. Log into frii.site
+2. Go to https://www.frii.site/api/dashboard
+3. Fill out the details.
+
+If you do not see the domain input field, you either do not own domains, or your session is invalid.
+</details>
+
+<details>
+<summary>2. Using the API directly</summary>
 1. Create an API key by making a `POST` request to `https://api.frii.site/create-api`, with the following body.
  ```
 {"domains":Array<string>, "perms":Array<string>,"comment":string}
@@ -45,15 +60,18 @@ We will be using the domain "awesome-domain.frii.site" as an example for all of 
 {"domains":["awesome-domain"],"perms":["content","type","delete"],"comment":"Changing from A to NS"}
 ```
 </details>
+</details>
 
-2. Make sure to store this API key somewhere secure. If someone get's a hold of it, they can do what ever they want with your domain.
+> [!CAUTION]  
+> Make sure to store this API key somewhere secure. If someone get's a hold of it, they can do what ever they want with your domain.
+
 
 ## Using the API
 All endpoints that currently support API keys require a `X-Api-Key` header, where the content is the API key (WITH the `$APIVx=` prefix
 
 ## Modifying a domain
 
-> [!WARNING]  
+> [!NOTE]  
 > You *must* specify every field, even if you aren't changing them.
 
 
