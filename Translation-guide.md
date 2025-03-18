@@ -9,6 +9,18 @@
 ### Setting up
 Firstly, create a fork of this repo, after that, clone it.
 
+
+### (Optional) setting up Visual Studio Code
+frii.site now supports i18n Ally extension. You can take advantage of it by simply installing the extension. The extension is most useful for developers, since it helps visualize translation keys
+
+![Näyttökuva 2025-3-18 kello 19 50 35](https://github.com/user-attachments/assets/f0dcf6f7-00e1-4280-8b2f-d93b49da24f9)
+
+![Näyttökuva 2025-3-18 kello 19 52 40](https://github.com/user-attachments/assets/8864cda2-a746-4350-bf40-9044035e0afe)
+
+![Näyttökuva 2025-3-18 kello 19 53 26](https://github.com/user-attachments/assets/0f214460-ac0e-4cec-a32e-ed95a93b190b)
+
+![Näyttökuva 2025-3-18 kello 19 53 43](https://github.com/user-attachments/assets/67ecc7b2-c2f7-42a6-b0b5-b088bf353732)
+
 ### Registering a new language
 Registering a new language is pretty easy, but still requires multiple steps. We will be using the french language for this example
 1. Add your language's name in its native languge in `src/locales/+lang.js`, like so: `"fr":"française"` (make sure you have basic knowledge of JSON)
