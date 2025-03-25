@@ -88,6 +88,8 @@ after:
 
 5. Start translating
 
+6. Credit yourself in the README.md (see guide below)
+
 ## Translation
 Here are some frequently asked questions, and answers. Bolded questions are extra important
 
@@ -102,6 +104,14 @@ Q: _How do I know if I did it correctly?_ Imagine yourself as a regular user, wo
 ## How do I submit this?
 1. Create a new branch called "translations/(your language)", and push it to **your fork of frii.site**
 2. Make a pull request into frii.site
+
+## How to credit yourself in README.md
+In the README.md file (located in the root of the project), copy the last line of the credits table, and replace the information with yours
+
+![Last item of the translation table highlighted](https://github.com/user-attachments/assets/bd22d85c-a6c8-4b40-9ab6-80e6b89ac05e)
+
+![What the end result should look like](https://github.com/user-attachments/assets/ff7113e6-a1fe-4c49-aee1-e32759deeb58)
+
 
 
 ## Rewards
