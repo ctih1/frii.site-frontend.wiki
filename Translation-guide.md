@@ -7,7 +7,7 @@
 
 ## Getting started
 ### Setting up
-Firstly, create a fork of this repo, after that, clone it.
+Firstly, create a fork of this repo, after that, clone it, and switch over to the `dev` branch.
 
 
 ### (Optional) setting up Visual Studio Code
