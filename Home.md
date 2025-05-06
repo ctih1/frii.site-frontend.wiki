@@ -1,3 +1,3 @@
-# Welcome to the frii.site wiki!
+# Migrated to guides.frii.site
 
-Take a look at the sidebar!
+Old versions of guides are still available here.
